@@ -13,6 +13,8 @@
 
 # Articles supplémentaires intéressants
 
+- [Mémoire sur la détection de relations spatiales entre des objets](http://w4.uqo.ca/dii/etudMaitrise/uploads/10.pdf)
+
 - [Comparaison des algorithmes r-cnn, fast r-cnn, faster r-cnn et yolo](https://towardsdatascience.com/r-cnn-fast-r-cnn-faster-r-cnn-yolo-object-detection-algorithms-36d53571365e).
 
 - [Comment fonctionne les algorithmes R-CNN, Yolo, SSD + comparaison de performances](https://cv-tricks.com/object-detection/faster-r-cnn-yolo-ssd/)
