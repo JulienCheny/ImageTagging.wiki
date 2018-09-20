@@ -1,6 +1,6 @@
 # Technologies
 
-Liste exhaustive [Awesome Object Detection](https://github.com/amusi/awesome-object-detection).
+Liste exhaustive : [Awesome Object Detection](https://github.com/amusi/awesome-object-detection).
 
 [Comparaison des algorithmes r-cnn, fast r-cnn, faster r-cnn et yolo](https://towardsdatascience.com/r-cnn-fast-r-cnn-faster-r-cnn-yolo-object-detection-algorithms-36d53571365e).
 
@@ -12,6 +12,8 @@ Liste exhaustive [Awesome Object Detection](https://github.com/amusi/awesome-obj
 
 # Softwares
 
-- Tensorflow
-- Yolo
-- Detectron
+- [Tensorflow](https://github.com/tensorflow/tensorflow) : utilise [Keras](https://github.com/keras-team/keras)
+- [TensorLayer](https://github.com/tensorlayer/tensorlayer)
+- [Darknet Yolo](https://github.com/AlexeyAB/darknet)
+- [Mask R-CNN](https://github.com/matterport/Mask_RCNN)
+- [Detectron](https://github.com/facebookresearch/Detectron) : utilise [Caffe2](https://github.com/caffe2/caffe2), [Mask R-CNN](https://github.com/matterport/Mask_RCNN) et [d'autres softwares](https://github.com/facebookresearch/Detectron#introduction)
