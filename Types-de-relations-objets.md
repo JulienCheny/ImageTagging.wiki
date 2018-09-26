@@ -12,9 +12,9 @@ objet dans l'espace : avion au sol, avion en vole
 
 Ces relations pourront être apprises automatiquement sans les définir pour chaque pair possible.
 
-- plan (2D) : sur, sous, dans, hors, à droite de, à gauche de, au-dessus de, en dessous de.
+- Directionnelle plan (2D) : sur, sous, dans, hors, à droite de, à gauche de, au-dessus de, en dessous de.
 - profondeur (3D) : devant, derrière, sur le même plan.
-- primaires :
+- topologiques :
 
 ![certaines relations ](https://image.ibb.co/gLrzWe/relations_spatiales.png)
 
