@@ -41,6 +41,6 @@ Peut-être une possibilité de déduire l'état d'un objet par sa relation avec 
 Il serait possible de déduire un espace par la combinaison de plusieurs objets :
 - de multiples arbres forment une forêt
 - des personnes, des voitures, des motos, des feux, des panneaux pourraient former une rue
-- un train et des personnes pourraient former une gare
+- un train, des personnes et des valises pourraient former une gare
 - des ordinateurs et des personnes pourraient former un bureau
 - un réfrigérateur, micro-onde, plaque de cuisson forment une cuisine
