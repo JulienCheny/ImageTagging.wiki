@@ -14,4 +14,4 @@
 
 - Étiquetage générale à une image (Descripteur)
 - [Type de relations objets](https://github.com/JulienCheny/ImageTagging/wiki/Types-de-relations-objets)
-- [Installer Detectron]
+- [Installer Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron)
