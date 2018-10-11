@@ -6,7 +6,7 @@
 
 - Recherche de [bases d'apprentissages](https://github.com/JulienCheny/ImageTagging/wiki/Bases-d'apprentissages).
 
-- Mise en oeuvre de [Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron)
+- Mise en oeuvre de [Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron). [issue 1](https://github.com/JulienCheny/ImageTagging/issues/1)
 
 ## Fonctionnement du système dans son ensemble 
 
