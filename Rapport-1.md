@@ -10,6 +10,6 @@
 
 ## Fonctionnement du système dans son ensemble 
 
-![img](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/images/Systeme%20image%20tagging.png)
+![Systeme image tagging](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/images/Systeme-image-tagging.png)
 
 Plusieurs étapes sont nécessaires afin de détecter des relations sur une image. L'image doit tout d’abord passer dans un détecteur d'objets s'inspirant d'une base d'apprentissage. Celui-ci retourne les différents objets de l'image. Les objets sont ensuite classés. Par des coefficients de distance préenregistrés, des relations sont déterminées entre les objets. Un moteur de traitement linguistique est utilisé pour indiquer les liaisons par des mots.
