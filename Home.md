@@ -12,6 +12,7 @@
 
 ## Rapport
 
-- Étiquetage générale à une image (Descripteur)
+- Étiquetage générale à une image (Descripteur) ([idée wiki](https://fr.wikipedia.org/wiki/Extraction_de_caract%C3%A9ristique_en_vision_par_ordinateur))
 - [Type de relations objets](https://github.com/JulienCheny/ImageTagging/wiki/Types-de-relations-objets)
 - [Installer Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron)
+- [Rapport 1](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-1)
