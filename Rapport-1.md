@@ -16,8 +16,10 @@ Plusieurs étapes sont nécessaires afin de détecter des relations sur une imag
 
 ## Les choix de recadrage du projet
 
-
+![Tableau recadrage projet](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/images/Tableau-recadrage-projet.png)
 
 En Rouge, ce sont les tâches qui sont trop complexe pour être mis en place pendant le projet
 
 En vert, ce sont les tâches qui seront exécutés en priorité. Les autres seront envisageable en perspective d’évolution.
+
+## Planning prévisionnel
