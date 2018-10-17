@@ -1,5 +1,8 @@
+## Installation Docker
+
 ### Prérequis
 - Carte graphique NVIDIA
+- Drivers NVIDIA, CUDA et peut être CUDNN
 - Docker
 
 ### Installer Docker
@@ -17,3 +20,24 @@
 $ docker build -t detectron .
 $ docker run --rm -it detectron
 ```
+
+## Installation avec Anaconda
+
+https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10#1-install-tensorflow-gpu-15-skip-this-step-if-tensorflow-gpu-15-is-already-installed
+
+### Prérequis
+
+- Carte graphique NVIDIA
+- Drivers NVIDIA, CUDA et CUDNN
+- Python 3.5 (3.7 trop récent)
+- Anaconda
+
+### Installation tensorflow
+
+https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md
+
+- exécuter dans l'invite de commande cmd :
+```
+# Pour GPU
+$ pip install tensorflow-gpu
+``` 
