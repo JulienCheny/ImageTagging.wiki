@@ -1,5 +1,7 @@
 # Index
 
+- [Ressources](https://github.com/JulienCheny/ImageTagging/wiki/Ressources)
+
 ## Projet
 
 - [Livrable](https://github.com/JulienCheny/ImageTagging/wiki/Livrable)
