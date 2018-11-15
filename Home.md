@@ -16,4 +16,4 @@
 - [Type de relations objets](https://github.com/JulienCheny/ImageTagging/wiki/Types-de-relations-objets)
 - [Installer Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron)
 - [Rapport 1](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-1)
-- [Résumé du rendez vous 14 11 18](https://github.com/JulienCheny/ImageTagging/wiki/R%C3%A9sum%C3%A9-du-rendez-vous-14-11-18)
+- [Récapitulatif du rendez vous 14 11 18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
