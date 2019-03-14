@@ -42,6 +42,8 @@ docker-compose up -d
 
 ### Télécharger les images du projet
 
-http://cocodataset.org/#download
-
-http://images.cocodataset.org/zips/train2014.zip
+Cette étape télécharge 38Go d'images coco. 
+Il est possible d'utiliser seulement la version 2014 ou 2017 afin de diviser par deux le temps de téléchargement. Il faudra ensuite modifier les variables dans le fichier de configuration (configs.conf) valFiles et trainFiles.
+```
+./download-cocoimages.sh
+```
