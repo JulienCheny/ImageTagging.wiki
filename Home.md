@@ -4,7 +4,7 @@
 
 ## Qualité
 
-- [guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
+- [Guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
 - [Guide d'utilisation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'utilisation)
 
 ## Projet
