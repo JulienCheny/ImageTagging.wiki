@@ -2,6 +2,11 @@
 
 - [Ressources](https://github.com/JulienCheny/ImageTagging/wiki/Ressources)
 
+## Qualité
+
+- [guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
+- [Guide d'utilisation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'utilisation)
+
 ## Projet
 
 - [Livrable](https://github.com/JulienCheny/ImageTagging/wiki/Livrable)
