@@ -9,13 +9,9 @@
 - [Docker-compose](https://github.com/docker/compose/releases)
 - [Nividia-docker-v2](https://github.com/nvidia/nvidia-docker/wiki/Installation-(version-2.0)) (voir [issue](https://github.com/NVIDIA/nvidia-docker/issues/848) pour l'installation linux mint)
 
-#### Alternative d'installation du driver Nvidia
+## Caryall automatique de toutes les installations de ce guide
 
-Exécuter la commande suivante : 
-
-```
-sudo ubuntu-drivers autoinstall
-```
+[Installation auto caryall](https://github.com/JulienCheny/ImageTagging/wiki/Installation-auto-caryall)
 
 ## Installer le projet
 
