@@ -19,8 +19,29 @@ sudo ubuntu-drivers autoinstall
 
 ## Installer le projet
 
-### Packages nécessaires aux installations suivante et à l'utilisation du projet
+### Package(s) nécessaire(s) aux installations suivante et à l'utilisation du projet
 
 ```
-sudo apt-get install build-essential cmake git apt-transport-https ca-certificates curl software-properties-common
+sudo apt-get install git wget unzip
 ```
+
+### Récupérer le projet
+
+```
+git clone https://github.com/JulienCheny/ImageTagging
+```
+
+### Installer l'environnement docker du projet
+
+Cette étape télécharge des images docker volumineuses.
+
+```
+cd ImageTagging
+docker-compose up -d
+```
+
+### Télécharger les images du projet
+
+http://cocodataset.org/#download
+
+http://images.cocodataset.org/zips/train2014.zip
