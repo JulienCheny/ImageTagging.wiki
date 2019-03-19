@@ -49,5 +49,14 @@ Voici un exemple permettant de tester le fonctionnement du détecteur d'objets :
 docker-compose exec pycoco ./darknet detect cfg/yolov3-tiny.cfg yolov3-tiny.weights data/dog.jpg
 ```
 
+Le résultat est affiché dans la sortie standard, et une image "predictions.jpg" est générée avec les boites des objets détectés.
+
 ## Détecter des objets avec les graphes de relations spatiales
 
+Voici la commande permettant de détecter les objets d'une image en effectuant successivement plusieurs détections avec des réseaux de neurones différents :
+
+```
+docker-compose exec pycoco python3 app/Detection.py  -c app/configs.conf - i [chemin_image]
+```
+
+Le résultat est affiché dans la sortie standard, et un fichier "result.txt" est généré, il contient le résultat de la détection.
