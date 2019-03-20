@@ -1,7 +1,5 @@
 # Index
 
-- [Ressources](https://github.com/JulienCheny/ImageTagging/wiki/Ressources)
-
 ## Qualité
 
 - [Guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
@@ -9,7 +7,9 @@
 
 ## Projet
 
-- [Livrable](https://github.com/JulienCheny/ImageTagging/wiki/Livrable)
+- [Livrable idée 1 (obsolète)](https://github.com/JulienCheny/ImageTagging/wiki/Livrable-id%C3%A9e-1-(obsol%C3%A8te))
+
+- Livrable idée 2 : [Récapitulatif du rendez vous 14/11/18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
 
 ## Etudes
 
@@ -19,9 +19,13 @@
 
 ## Rapport
 
-- [Etat de l'art](https://github.com/JulienCheny/ImageTagging/wiki/Etat-de-l'art)
+- [Rapport S9](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-S9)
+
+- [Récapitulatif du rendez vous 14/11/18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
+
+## Recherches obsolètes
+
 - Étiquetage générale à une image (Descripteur) ([idée wiki](https://fr.wikipedia.org/wiki/Extraction_de_caract%C3%A9ristique_en_vision_par_ordinateur))
 - [Type de relations objets](https://github.com/JulienCheny/ImageTagging/wiki/Types-de-relations-objets)
 - [Installer Detectron](https://github.com/JulienCheny/ImageTagging/wiki/Installer-Detectron)
-- [Rapport 1](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-1)
-- [Récapitulatif du rendez vous 14 11 18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
+- [Recherches sur l'idée 1 (obsolète)](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-1)
