@@ -10,6 +10,10 @@
 ## Utilisation
 ![Structure générale de la partie Utilisation](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/rapports/latexsrc-S9/images/H_structgen2use.png)
 
+# Documentation
+
+[Dossier documentation](https://github.com/JulienCheny/ImageTagging/tree/master/app/Documentation)
+
 # Diagrammes
 
 ## Apprentissage
@@ -21,6 +25,10 @@
 # Guides
 - [Guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
 - [Guide d'utilisation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'utilisation)
+
+# Tests
+
+- [Cahier de tests](https://github.com/JulienCheny/ImageTagging/blob/wiki-datas/DocTests.pdf)
 
 # Démonstrations
 
@@ -42,4 +50,12 @@ Enregistrement du graphe : [Graph.gml](https://github.com/JulienCheny/ImageTaggi
 
 ## Détection d'images
 
+### Commande
+
 ![Terminal fonction de Detection Yolo](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/images/DetectionYolo.png)
+
+### Résultat
+
+La détection retourne l'image suivante :
+
+![image de test prédite](https://raw.githubusercontent.com/JulienCheny/ImageTagging/wiki-datas/images/predictions.jpg)
