@@ -1,10 +1,12 @@
 # Index
 
-## Qualité
+## Guides
+
+- [Lancement du dual boot](https://github.com/JulienCheny/ImageTagging/wiki/Lancement-du-dual-boot)
 
 - [Guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation)
 - [Guide d'utilisation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'utilisation)
-
+- [Guide développeur](https://github.com/JulienCheny/ImageTagging/wiki/Guide-du-d%C3%A9veloppeur)
 ## Projet
 
 - [Livrable idée 1 (obsolète)](https://github.com/JulienCheny/ImageTagging/wiki/Livrable-id%C3%A9e-1-(obsol%C3%A8te))
