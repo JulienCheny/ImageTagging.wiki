@@ -13,6 +13,12 @@
 
 - Livrable idée 2 : [Récapitulatif du rendez vous 14/11/18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
 
+## Présentations
+
+- [Soutenance semestre 9](https://github.com/JulienCheny/ImageTagging/raw/wiki-datas/PRD_Presentation_S9.pptx)
+- [Soutenance semestre 10](https://github.com/JulienCheny/ImageTagging/raw/wiki-datas/PRD_Presentation_S10.pptx)
+- [Schémas](https://github.com/JulienCheny/ImageTagging/raw/wiki-datas/Sch%C3%A9mas.pptx)
+
 ## Etudes
 
 - [Ressources](https://github.com/JulienCheny/ImageTagging/wiki/Ressources)
