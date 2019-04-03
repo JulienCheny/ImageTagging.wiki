@@ -58,13 +58,13 @@ Le résultat est affiché dans la sortie standard, et une image "predictions.jpg
 Voici la commande python permettant de lancer le détecteur d'objets :
 
 ```
-docker-compose exec pycoco python3 detect.py -l [librairie_darknet] -c [config_réseau] -w [poids_réseau] -d [données_réseau] -i [chemin_image]
+docker-compose exec pycoco python3 app/detect.py -l [librairie_darknet] -c [config_réseau] -w [poids_réseau] -d [données_réseau] -i [chemin_image]
 ```
 
 Par exemple :
 
 ```
-docker-compose exec pycoco python3 detect.py -l "/srv/darknet/libdarknet.so" -c "/srv/darknet/cfg/yolov3-tiny.cfg" -w "/srv/darknet/yolov3-tiny.weights" -d "/srv/darknet/cfg/coco.data" -i "/srv/app/test/image_test.png"
+docker-compose exec pycoco python3 app/detect.py -l "/srv/darknet/libdarknet.so" -c "/srv/darknet/cfg/yolov3-tiny.cfg" -w "/srv/darknet/yolov3-tiny.weights" -d "/srv/darknet/cfg/coco.data" -i "/srv/app/test/image_test.png"
 ```
 
 ## Détecter des objets avec les graphes de relations spatiales
