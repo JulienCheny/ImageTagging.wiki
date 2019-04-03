@@ -30,7 +30,9 @@ Les paramètres pour chaque réseau se trouvent dans le dossier /srv/datas/[nom_
 
 Ici par exemple nous apprenons le réseau de l'objet "person".
 ```
-docker-compose exec pycoco ./darknet/darknet detector train datas/person/person.data darknet/cfg/yolov3-tiny.cfg
+docker-compose exec pycoco sh
+cd darknet
+./darknet detector train /srv/datas/person/person.data cfg/yolov3-tiny.cfg
 ```
 
 ## Détecter des objets (mode standard)
@@ -72,9 +74,7 @@ docker-compose exec pycoco python3 app/detect.py -l "/srv/darknet/libdarknet.so"
 Voici la commande permettant de détecter les objets d'une image en effectuant successivement plusieurs détections avec des réseaux de neurones différents :
 
 ```
-docker-compose exec pycoco sh
-cd darknet
-python3 app/Detection.py  -c app/configs.conf - i [chemin_image]
+docker-compose exec pycoco python3 app/Detection.py  -c app/configs.conf - i [chemin_image]
 ```
 
 Le résultat est affiché dans la sortie standard, et un fichier "result.txt" est généré, il contient le résultat de la détection.
