@@ -40,16 +40,32 @@ Il est possible de détecter des objets dans un image en utilisant Yolo de Darkn
 Voici la commande utilisant le script Shell de Darknet pour détecter des objets dans une image :
 
 ```
-docker-compose exec pycoco ./darknet detect [config_réseau] [poids_réseau] [chemin_image]
+docker-compose exec pycoco sh
+cd darknet
+./darknet detect [config_réseau] [poids_réseau] [chemin_image]
 ```
 
 Voici un exemple permettant de tester le fonctionnement du détecteur d'objets :
 
 ```
-docker-compose exec pycoco ./darknet detect cfg/yolov3-tiny.cfg yolov3-tiny.weights data/dog.jpg
+docker-compose exec pycoco sh
+cd darknet
+./darknet detect cfg/yolov3-tiny.cfg yolov3-tiny.weights data/dog.jpg
 ```
 
 Le résultat est affiché dans la sortie standard, et une image "predictions.jpg" est générée avec les boites des objets détectés.
+
+Voici la commande python permettant de lancer le détecteur d'objets :
+
+```
+docker-compose exec pycoco python3 detect.py -l [librairie_darknet] -c [config_réseau] -w [poids_réseau] -d [données_réseau] -i [chemin_image]
+```
+
+Par exemple :
+
+```
+docker-compose exec pycoco python3 detect.py -l "/srv/darknet/libdarknet.so" -c "/srv/darknet/cfg/yolov3-tiny.cfg" -w "/srv/darknet/yolov3-tiny.weights" -d "/srv/darknet/cfg/coco.data" -i "/srv/app/test/image_test.png"
+```
 
 ## Détecter des objets avec les graphes de relations spatiales
 
