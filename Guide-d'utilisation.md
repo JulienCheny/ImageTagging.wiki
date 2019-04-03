@@ -72,7 +72,9 @@ docker-compose exec pycoco python3 app/detect.py -l "/srv/darknet/libdarknet.so"
 Voici la commande permettant de détecter les objets d'une image en effectuant successivement plusieurs détections avec des réseaux de neurones différents :
 
 ```
-docker-compose exec pycoco python3 app/Detection.py  -c app/configs.conf - i [chemin_image]
+docker-compose exec pycoco sh
+cd darknet
+python3 app/Detection.py  -c app/configs.conf - i [chemin_image]
 ```
 
 Le résultat est affiché dans la sortie standard, et un fichier "result.txt" est généré, il contient le résultat de la détection.
