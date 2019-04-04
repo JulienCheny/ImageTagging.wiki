@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Une fois le [guide d'installation](https://github.com/JulienCheny/ImageTagging/wiki/Guide-d'installation) terminé, un conteneur docker est en fonctionnement avec yolo, les scripts du projet et les ressources nécessaires (images, annotations).
 
 Vous pouvez maintenant exécuter les commandes d'utilisation suivante.
