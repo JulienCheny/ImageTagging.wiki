@@ -29,6 +29,8 @@
 
 - [Rapport S9](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-S9)
 
+-[Rapport S10](https://github.com/JulienCheny/ImageTagging/wiki/Rapport-S10)
+
 - [Récapitulatif du rendez vous 14/11/18](https://github.com/JulienCheny/ImageTagging/wiki/Recapitulatif-du-rendez-vous-14-11-18)
 
 ## Recherches obsolètes
